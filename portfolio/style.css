@@ -1,0 +1,139 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: #6a0dad; /* Roxo principal */
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Início ===== */
+.inicio {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f3e5f5;
+}
+
+.foto-perfil {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 4px solid #6a0dad;
+}
+
+.inicio span {
+  color: #6a0dad;
+}
+
+/* ===== Sobre ===== */
+.sobre {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+/* ===== Projetos ===== */
+.projetos {
+  padding: 40px 20px;
+  background-color: #ede7f6;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 280px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.card h3 {
+  margin: 15px 10px 5px;
+  color: #6a0dad;
+}
+
+.card p {
+  margin: 0 10px 15px;
+  font-size: 0.95em;
+}
+
+/* ===== Contato ===== */
+.contato {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.email {
+  display: inline-block;
+  margin-top: 10px;
+  color: #6a0dad;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.email:hover {
+  text-decoration: underline;
+}
+
+/* ===== Rodapé ===== */
+footer {
+  background-color: #6a0dad;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9em;
+}
